@@ -62,7 +62,9 @@
    - Invariants will be enforced by Event() constructor
 
 ## CRUD Service and Service Invariants
- 
+ - studentId's must be unique to each student object.
+ - _student must not be directly returned from GetAllStudents()
+ - when identifier is not found, service throws KeyNotFound exception
 
 ## UML Class Diagram
  -Test1Memo_UML_Handout.drawio
