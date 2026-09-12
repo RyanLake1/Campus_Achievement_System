@@ -51,17 +51,17 @@
    - non-null and non-empty Name
    - non-null and non-empty Name that ends with @charlotte.edu
    - points assigned to 0 in constructor
-   - Student constructor will enforce the inavariants
+   - Student constructor will enforce the invariants
  - Activity :
    - Must have non-null and non-empty description
    - EventId must be unique and non-null
-   - Activity() constructor will enforce inavariants
+   - Activity() constructor will enforce invariants
  - Event : 
    - Must have non-null unique id
    - non-null, non-empty eventName
    - Invariants will be enforced by Event() constructor
 
-## UML Class Diagaram
+## UML Class Diagram
  -Test1Memo_UML_Handout.drawio
 
 ## Program.cs Demonstration Results
