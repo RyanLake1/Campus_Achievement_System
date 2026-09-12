@@ -61,6 +61,9 @@
    - non-null, non-empty eventName
    - Invariants will be enforced by Event() constructor
 
+## CRUD Service and Service Invariants
+ 
+
 ## UML Class Diagram
  -Test1Memo_UML_Handout.drawio
 
