@@ -67,7 +67,32 @@
  - when identifier is not found, service throws KeyNotFound exception
 
 ## UML Class Diagram
- -Test1Memo_UML_Handout.drawio
+ -Test1Memo_UML_Handout.drawio 
 
 ## Program.cs Demonstration Results
+=== CREATE ===
+Two students were added.
+
+=== READ ONE ===
+ID: 1001
+Name: Eric Tang
+Email: eric.tang@uncc.edu
+Points: 0
+
+=== READ ALL ===
+1001 - Eric Tang - Points: 0
+1002 - Ryan Lake - Points: 0
+
+=== UPDATE ===
+Eric Tang now has 25 points.
+
+=== DELETE ===
+Student 1002 was removed.
+Remaining students:
+1001 - Eric Tang - Points: 25
+
+=== REJECTED DOMAIN OPERATION ===
+Rejected: Points must be greater than zero. (Parameter 'points')
+Student 1001 still has 25 points.
+
 
