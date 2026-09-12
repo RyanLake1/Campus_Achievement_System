@@ -43,7 +43,7 @@
 
 ## Selected Domain Objects and CRC Cards
  - Student, Activity, Event
- - 
+ - Test1Memo_CRC_Card_Handout.drawio
 
 ## Class Invariants and Enforcement
  - Student : 
@@ -61,5 +61,8 @@
    - non-null, non-empty eventName
    - Invariants will be enforced by Event() constructor
 
+## UML Class Diagaram
+ -Test1Memo_UML_Handout.drawio
 
+## Program.cs Demonstration Results
 
