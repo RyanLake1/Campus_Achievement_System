@@ -41,5 +41,25 @@
 - Campus Achievement System : Does not need to be a class, this is more the title of the entire project. Could be synonomous with system?
 - Campus : Does not need to be a class as there is only one instance of the Campus and all events are tied to the sole UNCC campus.
 
+## Selected Domain Objects and CRC Cards
+ - Student, Activity, Event
+ - 
+
+## Class Invariants and Enforcement
+ - Student : 
+   - Must have a non-null and non-empty StudentId
+   - non-null and non-empty Name
+   - non-null and non-empty Name that ends with @charlotte.edu
+   - points assigned to 0 in constructor
+   - Student constructor will enforce the inavariants
+ - Activity :
+   - Must have non-null and non-empty description
+   - EventId must be unique and non-null
+   - Activity() constructor will enforce inavariants
+ - Event : 
+   - Must have non-null unique id
+   - non-null, non-empty eventName
+   - Invariants will be enforced by Event() constructor
+
 
 
