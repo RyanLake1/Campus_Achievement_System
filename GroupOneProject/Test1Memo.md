@@ -43,7 +43,7 @@
 
 ## Selected Domain Objects and CRC Cards
  - Student, Activity, Event
- - Test1Memo_CRC_Card_Handout.drawio
+ - Test1Memo_CRC_Card_Handout.png
 
 ## Class Invariants and Enforcement
  - Student : 
@@ -67,7 +67,7 @@
  - when identifier is not found, service throws KeyNotFound exception
 
 ## UML Class Diagram
- -Test1Memo_UML_Handout.drawio 
+ -Test1Memo_UML_Handout.png 
 
 ## Program.cs Demonstration Results
 === CREATE ===
