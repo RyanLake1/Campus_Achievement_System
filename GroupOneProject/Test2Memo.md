@@ -71,3 +71,27 @@ Student - StudentDashboard - internal
     3. The dashboard displays the results in the console.
 - Failure Flow: If the student does not exist, the system reports an error. An empty history is displayed normally.
 - Postconditions: Student statistics are displayed without changing the student's data.
+
+## Responsibility and Collaboration Traces
+Use Case 1 - Event creation
+Organization Admin -> Program.cs -> IEventManager
+-> EventService
+-> Event
+
+Use Case 2 - Activity creation
+Organization member and admin -> Program.cs -> IActivityManager
+-> EventService
+-> Event
+-> ActivityRepository
+-> Activity
+
+Use Case 3 - Participation record creation
+Activity Manager -> Program.cs -> IParticipationService
+-> ParticipationRecordService
+-> ParticipationRecord
+
+Use Case 4 - Display students stats
+Student -> Program.cs -> IStudentDashboardService
+-> ParticipationRecordService
+-> ParticipationRecord
+-> Activity, Student
