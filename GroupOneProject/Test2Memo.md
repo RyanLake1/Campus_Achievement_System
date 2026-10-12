@@ -103,3 +103,26 @@ Student -> UseCaseDemonstration.cs -> UseCases.cs -> IStudentDashboardService
 -> ParticipationRecordService
 -> ParticipationRecord
 -> Activity, Student
+
+## SOLID Design Reflection
+### S - Single Responsibility
+
+EventService handles access to Event and access to Activity. The actors that could request a change are organization member and admin. This means it has two reasons for change and responsibilities. This is justified because activities are only able to exist within an event, and not outside of one, so there are no ways to handle activities outside of going through an Event. We handled these two responsibilities through creating two interfaces, IActivityManager and IEventManager, which EventService implements. This separates access to activities and events, even though EventService has to handle both.
+
+ParticipationRecordService actors are students and Activity Manager. Activity manager pairs Student with an Activity. Student views their dashboard through ParticipationService as well. This gives this class two responsibilities and reasons for change, with both managing participation records and viewing a student dashboard. This is not justified, as the responsibilities could be separated into two separate service classes without harming operation capabilities or other principles. A student dashboard could also operate through calling IParticipationRecordService to get information about relevant participation information without being able to perform all CRUD functions.
+
+### O - Open/Closed
+The Open/CLosed Principle is when classes should be open for extension but closed for modification. This means that new functionality can be added without having to change existing code. In the Campus Achievement System, EventService implements the IEventManger and IActivityManager interfaces, which define operation for managing events and activities. By separating the interfaces from their implementation, the system allows us to extend functionality without changing the code that depends on those interfaces.
+
+### L - Liskov Substitution
+The Liskov Substitution Principle states that the implementation should be able to replace its interface without changing the expected behavior of the program. In the example of the Campus Achievement System, EventService implements the IEventManager and IActivityManager interfaces. These interfaces follow CRUD operations such as adding, retrieving, and removing events or activities. The EventService class follows their contracts by rejecting duplicate event IDs and throwing a KeyNotFoundException when an event cannot be found.
+
+### I - Interface Segregation
+The single client role represented by the IActivityManager interface is the creation and management of activities. The operations grouped within this interface belong together because they are all associated with CRUD operations for activities owned by an event. The single client role represented by the IEventManager is the same as the IActivityManager, but for CRUD operations on the Event repository. These methods were split into separate interfaces because certain actors can create events and activities (admins) whereas members can only create activities. The single client role represented by the IOrganizationService, IParticipationService, and IStudentService is to facilitate CRUD operations on their respective repositories. The IStudentDashboardService’s single client role is to display a student object’s dashboard containing information about their activity history and point accumulation. The ParticipationRecordService class implements the IStudentDashboardService as well as the IParticipationService because it’s responsible for storing the participation records as well as displaying all records associated with a given student.
+
+### D - Dependency Inversion
+UseCases could depend on actual services like EventService or ParticipationRecordService instead of interfaces. In order to prevent this, it relies on interfaces instead, which methods are provided through constructor injection. Because it depends on high level services like IEventManager, IActivityManager, IParticipationService, and IStudentDashboardService, each use case is only given the minimum amount of responsibility and information it needs to successfully complete its goal. This also allows switching services at runtime that implement the necessary interfaces without needing to change the client services at all.
+
+
+
+
