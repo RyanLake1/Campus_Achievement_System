@@ -25,7 +25,7 @@ Student - StudentDashboard - internal
 - Preconditions: The organization exists, and the admin can create events.
 - Primary Flow:
     1. Admin enters the event information.
-    2. `Program.cs` calls `EventService`.
+    2. `UseCaseDemostration.cs` calls `EventService`.
     3. `EventService` checks the organization and creates an `Event`.
     4. The event is saved, and the system confirms creation.
 - Failure Flow: If the organization is missing or event information is invalid, the request is rejected and no event is saved.
@@ -39,7 +39,7 @@ Student - StudentDashboard - internal
 - Preconditions: The event exists, and the requester can manage its activities.
 - Primary Flow:
     1. Member selects an event and enters activity information and point value.
-    2. `Program.cs` calls the activity-management operation.
+    2. `UseCaseDemostration.cs` calls the activity-management operation.
     3. The system creates an `Activity` and adds it to the event's activities.
     4. The system confirms creation.
 - Failure Flow: If the event is missing or the activity information is invalid, no activity is added.
@@ -66,7 +66,7 @@ Student - StudentDashboard - internal
 - Trigger: Student requests the dashboard.
 - Preconditions: The student exists.
 - Primary Flow:
-    1. `Program.cs` calls the student dashboard.
+    1. `UseCaseDemostration.cs` calls the student dashboard.
     2. The dashboard gets the student's points and participation history.
     3. The dashboard displays the results in the console.
 - Failure Flow: If the student does not exist, the system reports an error. An empty history is displayed normally.
@@ -74,24 +74,24 @@ Student - StudentDashboard - internal
 
 ## Responsibility and Collaboration Traces
 Use Case 1 - Event creation
-Organization Admin -> Program.cs -> IEventManager
+Organization Admin -> UseCaseDemostration.cs -> IEventManager
 -> EventService
 -> Event
 
 Use Case 2 - Activity creation
-Organization member and admin -> Program.cs -> IActivityManager
+Organization member and admin -> UseCaseDemostration.cs -> IActivityManager
 -> EventService
 -> Event
 -> ActivityRepository
 -> Activity
 
 Use Case 3 - Participation record creation
-Activity Manager -> Program.cs -> IParticipationService
+Activity Manager -> UseCaseDemostration.cs -> IParticipationService
 -> ParticipationRecordService
 -> ParticipationRecord
 
 Use Case 4 - Display students stats
-Student -> Program.cs -> IStudentDashboardService
+Student -> UseCaseDemostration.cs -> IStudentDashboardService
 -> ParticipationRecordService
 -> ParticipationRecord
 -> Activity, Student
