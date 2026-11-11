@@ -54,3 +54,5 @@ of having multiple classes required to complete the claiming process. These clas
 of a mediator class to coordinate their responsibilities. The RewardClaimCoordinator takes on the role of the mediator for this use-case where it
 is responsible for directing the workflow and making sure all processes will complete in unison. For example, if a student does not have the required points,
 the reward is out of stock, or the email cannot be sent to the student, then the entire operation should be cancelled. 
+
+**Important** View dependency section of README.md to install dependencies related to sending emails
