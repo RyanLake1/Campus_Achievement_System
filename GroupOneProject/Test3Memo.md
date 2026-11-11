@@ -2,7 +2,7 @@
 
 ## Design Pattern Integration Reflection
 
-### Name
+### Evan Barber
 
 #### Design-Pattern Selection and Justification
 
@@ -56,3 +56,19 @@ is responsible for directing the workflow and making sure all processes will com
 the reward is out of stock, or the email cannot be sent to the student, then the entire operation should be cancelled. 
 
 **Important** View dependency section of README.md to install dependencies related to sending emails
+
+### Ryan Lake
+
+#### Design-Pattern Selection and Justification
+
+I selected the Builder design pattern (creational category). It supports the Activity Creation use case. The problem 
+that motivated it was that the current class's constructor is already pretty lengthy, with some required input and some
+optional. It is also likely to only grow more in the future, making the creation of an Activity very difficult and
+unwieldy. 
+
+The builder pattern separates the construction of an Activity into parts, with the required inputs being in 
+ActivityBuilder's constructor and the optional inputs being given through additional builder methods. This allows class
+creation to be separated into chunks and more usable for the client, as well as making development easier by separating
+optional inputs and allowing for earlier validation. Having an activity builder interface also allows for separate 
+activity builders to be created and used in the future with different behavior, such as having additional rules for an 
+Activity name or location, without editing the Activity class.
