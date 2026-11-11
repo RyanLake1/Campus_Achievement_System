@@ -19,3 +19,28 @@ The Mediator pattern `RecordParticipation` resolves this by acting as a central 
 It instantiates a `ParticipationRecord` entity in memory, delegates storage to `IParticipationService`, credits points via `IStudentService`, and executes a compensating rollback if point allocation fails. 
 
 This keeps our domain services completely decoupled, satisfies SRP and the Dependency Inversion Principle (DIP), and provides a clean, testable transaction flow
+
+### Eric Tang
+
+#### Design-Pattern Selection and Justification
+
+I selected the Chain of Responsibility pattern from the behavioral category
+for the Register Student Account use case, GitHub Issue #13. Registration
+requires several checks before an account can be created: a positive student
+ID, a nonblank name, a valid university email, and no duplicate ID or email.
+As registration requirements evolve, placing every check in one method
+could make that method harder to maintain.
+
+`StudentRegistrationService` connects the handlers and sends each request
+to the first handler. Each validation handler either rejects the request
+or forwards it to its successor. After all checks pass,
+`CreateStudentHandler` creates a student with zero points and stores it
+through `IStudentService`. The demonstration runs from
+`UseCaseDemonstration.cs`.
+
+This design gives each handler a focused responsibility and allows
+individual rules to change without rewriting the console interaction.
+The tradeoff is additional classes and the need to configure the chain
+in the correct order. A single method would be simpler if the rules
+remained permanently small and fixed. Accounts currently remain in
+memory for the application session.
