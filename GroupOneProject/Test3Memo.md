@@ -44,3 +44,13 @@ The tradeoff is additional classes and the need to configure the chain
 in the correct order. A single method would be simpler if the rules
 remained permanently small and fixed. Accounts currently remain in
 memory for the application session.
+
+### Ryan Kane
+
+#### Design-Pattern Selection and Justification
+
+I Selected the Mediator design pattern to support the student claiming a reward use-case. This selection was motivated by the design problem
+of having multiple classes required to complete the claiming process. These classes would become tightly coupled in the workflow without the use 
+of a mediator class to coordinate their responsibilities. The RewardClaimCoordinator takes on the role of the mediator for this use-case where it
+is responsible for directing the workflow and making sure all processes will complete in unison. For example, if a student does not have the required points,
+the reward is out of stock, or the email cannot be sent to the student, then the entire operation should be cancelled. 
