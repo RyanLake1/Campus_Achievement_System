@@ -1,5 +1,6 @@
 ﻿using GroupOneProject.Contracts;
 using GroupOneProject.Domain;
+using GroupOneProject.Persistence;
 using GroupOneProject.Service;
 using GroupOneProject.Service.Authentication;
 
@@ -7,38 +8,46 @@ namespace GroupOneProject;
 
 public class Program
 {
-    public static void Main(string[] args)
+    public static void NotMain(string[] args)
     {
+        DbInitializer.InitializeDatabase();
+        DbSeeder.Seed();
+
         var builder = WebApplication.CreateBuilder(args);
 
         builder.Services.AddControllers();
 
         // Students
-        builder.Services.AddSingleton<IStudentService, StudentService>();
+        builder.Services.AddSingleton<IStudentService, StudentServiceSqlite>();
+
+        // Organizations & OrgMembers
+        builder.Services.AddSingleton<IOrganizationService, OrganizationServiceSqlite>();
         
-        builder.Services.AddSingleton<IOrgMemberService, OrgMemberService>();
-        
+        builder.Services.AddSingleton<IOrgMemberService, OrgMemberServiceSqlite>();
+
+        // Authentication
         builder.Services.AddSingleton<IAuthenticationService, AuthenticationService>();
 
         // Participation
-        builder.Services.AddSingleton<ParticipationRecordService>();
+        builder.Services.AddSingleton<ParticipationRecordServiceSqlite>();
 
         builder.Services.AddSingleton<IParticipationService>(
-            provider => provider.GetRequiredService<ParticipationRecordService>());
+            provider => provider.GetRequiredService<ParticipationRecordServiceSqlite>());
 
         builder.Services.AddSingleton<IStudentDashboardService>(
-            provider => provider.GetRequiredService<ParticipationRecordService>());
+            provider => provider.GetRequiredService<ParticipationRecordServiceSqlite>());
 
         // Events and Activities
-        builder.Services.AddSingleton<EventService>();
+        builder.Services.AddSingleton<EventServiceSqlite>();
 
         builder.Services.AddSingleton<IEventManager>(
-            provider => provider.GetRequiredService<EventService>());
+            provider => provider.GetRequiredService<EventServiceSqlite>());
 
         builder.Services.AddSingleton<IActivityManager>(
-            provider => provider.GetRequiredService<EventService>());
-        
-        // Remaining services go here
+            provider => provider.GetRequiredService<EventServiceSqlite>());
+
+        // Rewards
+        // builder.Services.AddSingleton<IRewardService, RewardServiceSqlite>();
         
         builder.Services.AddCors(options =>
         {
