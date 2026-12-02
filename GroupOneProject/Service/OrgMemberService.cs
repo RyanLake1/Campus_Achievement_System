@@ -14,21 +14,43 @@ public class OrgMemberService : IOrgMemberService
     {
         _organizationMembers = new List<OrgMember>
         {
-            new OrgMember(
+            OrgMember.RestoreAdmin(
                 Guid.Parse("11111111-1111-1111-1111-111111111111"),
-                Guid.Parse("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"),
+                OrganizationService.VolunteersId,
                 "Alex Johnson",
                 "alex@charlotte.edu",
-                "password",
-                isOrganizationAdmin: true
+                "AQAAAAIAAYagAAAAEB8zDJe+coY/OoXoTpEgFUMjjURg3rfCAM56BG9b6CYTYTdpjwB91eFJ9lUvc0/hzQ=="
             ),
 
             new OrgMember(
                 Guid.Parse("22222222-2222-2222-2222-222222222222"),
-                Guid.Parse("bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"),
+                OrganizationService.CareerDevelopmentId,
                 "Sarah Williams",
-                "sarah@charlotte.edu",
-                "password"
+                "sarah@charlotte.edu"
+            ),
+
+            OrgMember.RestoreAdmin(
+                Guid.Parse("33333333-3333-3333-3333-333333333333"),
+                OrganizationService.CareerDevelopmentId,
+                "Career Development Admin",
+                "career.admin@example.com",
+                "AQAAAAIAAYagAAAAEBE7aGbV9sReLufnUYYLuKcUlgEQEwgGendjFb/qfUhslwISjVWJIvxOVjVOnwOnfg=="
+            ),
+
+            OrgMember.RestoreAdmin(
+                Guid.Parse("44444444-4444-4444-4444-444444444444"),
+                OrganizationService.ChessClubId,
+                "Chess Club Admin",
+                "checkmate@example.com",
+                "AQAAAAIAAYagAAAAEI9QUVAHjfKev4fxLrIUWLW9whak9tOyzDXJBiRXFlxXuP2QU9BDGPVJOw80tvSlTg=="
+            ),
+
+            OrgMember.RestoreAdmin(
+                Guid.Parse("55555555-5555-5555-5555-555555555555"),
+                OrganizationService.CodeEightId,
+                "Code Eight Admin",
+                "programming@example.com",
+                "AQAAAAIAAYagAAAAEB+erdCSzU/xxBDY+WATCFG0gBRpV7jZOsRsj1Vzg0o2dASo3lOOqakGul+NoBrzgQ=="
             )
         };
     }
