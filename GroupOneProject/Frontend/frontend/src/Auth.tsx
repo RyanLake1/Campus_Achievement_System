@@ -5,6 +5,11 @@ import { api, errorText } from './api'
 import { Brand } from './ui'
 import type { Account } from './types'
 
+const demoAccounts = [
+  { label: 'Student', email: 'john@example.com' },
+  { label: 'Admin', email: 'alex@charlotte.edu' },
+]
+
 export default function Auth({ onLogin }: { onLogin: (account: Account) => void }) {
   const [register, setRegister] = useState(false)
   const [email, setEmail] = useState('')
@@ -60,8 +65,11 @@ export default function Auth({ onLogin }: { onLogin: (account: Account) => void 
           <button className="button primary full" disabled={busy}>{busy ? 'Please wait…' : register ? 'Create account' : 'Sign in'}<ArrowRight size={17} /></button>
         </form>
         {!register && <details className="demo-accounts"><summary>Demo accounts <ChevronDown size={15} /></summary>
-          {[['Student', 'john@example.com'], ['Organization admin', 'alex@charlotte.edu'], ['Organization member', 'sarah@charlotte.edu']].map(([role, address]) =>
-            <button key={address} type="button" disabled={busy} onClick={() => { setEmail(address); setError('') }}><span>{role}</span>{address}</button>)}
+          {demoAccounts.map(account => (
+            <button key={account.email} type="button" disabled={busy} onClick={() => { setEmail(account.email); setError('') }}>
+              <span>{account.label}</span>{account.email}
+            </button>
+          ))}
         </details>}
       </div>
     </section>
