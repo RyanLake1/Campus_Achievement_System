@@ -13,6 +13,7 @@ Start the app locally and enter one of these seeded accounts on the sign-in page
 
 | Account | Email | Password |
 | --- | --- | --- |
+| John Smith (student)     | `jane@example.com`         | Leave blank   |
 | Jane Doe (student) | `jane@example.com` | Leave blank |
 | UNCC Volunteers admin | `alex@charlotte.edu` | `sire7302617` |
 | Career Development admin | `career.admin@example.com` | `rays3234198` |
