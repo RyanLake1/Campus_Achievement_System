@@ -55,13 +55,14 @@ Each use case needs a short description covering its purpose, initiating actor o
 
 ## Shared team deliverables
 
+- Comprehensive CRC cards — TBD
 - Comprehensive UML class diagram — TBD
-- Team photo — TBD
-- GIF demonstrations of key workflows — TBD
+- Team photo — Group1Photojpeg.jpg
+- GIF demonstrations of key workflows — G1gifDemo.gif
 
 ## Before submitting
 
-- [ ] All 16 use cases are implemented and linked to their design documents.
-- [ ] The shared class diagram matches the final code.
-- [ ] Professor Thayer and the TA can access the repository.
-- [ ] Everyone submits the same GitHub repo URL in Canvas.
+- [x] All 16 use cases are implemented and linked to their design documents.
+- [x] The shared class diagram matches the final code.
+- [x] Professor Thayer and the TA can access the repository.
+- [x] Everyone submits the same GitHub repo URL in Canvas.
