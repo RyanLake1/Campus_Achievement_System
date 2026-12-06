@@ -30,10 +30,10 @@ Each use case needs a short description covering its purpose, initiating actor o
 | Ryan Lake | Confirm second use case | TBD | TBD | TBD |
 | Ryan Lake | Event Creation | TBD | TBD | TBD |
 | Ryan Lake | Activity Creation | TBD | TBD | TBD |
-| Ryan Kane | Manage Rewards Catalog | TBD | TBD | TBD |
-| Ryan Kane | View Rewards Catalog | TBD | TBD | TBD |
-| Ryan Kane | Claim Reward | TBD | TBD | TBD |
-| Ryan Kane | View Organizations | TBD | (https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/Test2MemoCRC.drawio.pdf) | TBD |
+| Ryan Kane | Manage Rewards Catalog | Allows organization administrators to add new rewards with a name, point cost, and starting quantity, adjust the stock of existing rewards, and remove rewards from the catalog. | (https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/FinalDocumentation/RyanKane/RyanKaneCRC.drawio.pdf) | TBD |
+| Ryan Kane | View Rewards Catalog | Allows users to browse available campus rewards and view their point costs and remaining quantities. Students can claim eligible rewards, while organization administrators have access to reward management controls. | (https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/FinalDocumentation/RyanKane/RyanKaneCRC.drawio.pdf) | TBD |
+| Ryan Kane | Claim Reward | Allows students to redeem a reward using their accumulated points. The system verifies sufficient points and stock, sends a confirmation email, and then deducts the reward quantity and student points. | ](https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/FinalDocumentation/RyanKane/RyanKaneCRC.drawio.pdf) | [TBD](https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/FinalDocumentation/RyanKane/ClaimingAReward.png) |
+| Ryan Kane | View Organizations | Allows students and organization members to browse a directory of campus organizations and view their associated upcoming and ongoing events. | (https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/Test2MemoCRC.drawio.pdf) | [TBD](https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/FinalDocumentation/RyanKane/ViewAllOrganizations.png) |
 | Evan Barber | View Event Calendar | TBD | TBD | TBD |
 | Evan Barber | Participation Record Creation | TBD | TBD | TBD |
 | Evan Barber | View Event Summary | TBD | TBD | TBD |
