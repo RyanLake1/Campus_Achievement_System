@@ -45,7 +45,7 @@ Each use case needs a short description covering its purpose, initiating actor o
 |---|---|---|---|---|
 | Eric Tang | Chain of Responsibility | Behavioral | Register Student Account | TBD |
 | Ryan Lake | Builder | Creational | Activity Creation | TBD |
-| Ryan Kane | Mediator | Behavioral | Claim Reward | TBD |
+| Ryan Kane | Mediator | Behavioral | Claim Reward | The RewardClaimCoordinator acts as a central mediator that coordinates interactions between the RewardService, StudentService, RewardFulfiller, and EmailService during the reward-claim process. This centralizes the redemption workflow and prevents these components from needing to communicate directly with one another. |
 | Evan Barber | Mediator | Behavioral | Participation Record Creation | TBD |
 
 ## Shared team deliverables
