@@ -11,13 +11,14 @@ Campus Achievement System is a C# application for UNC Charlotte students and cam
 
 Start the app locally and enter one of these seeded accounts on the sign-in page.
 
-| Account | Email | Password |
-| --- | --- | --- |
-| Jane Doe (student) | `jane@example.com` | Leave blank |
-| UNCC Volunteers admin | `alex@charlotte.edu` | `sire7302617` |
+| Account                  | Email                      | Password      |
+|--------------------------|----------------------------|---------------|
+| John Smith (student)     | `jane@example.com`         | Leave blank   |
+| Jane Doe (student)       | `jane@example.com`         | Leave blank   |
+| UNCC Volunteers admin    | `alex@charlotte.edu`       | `sire7302617` |
 | Career Development admin | `career.admin@example.com` | `rays3234198` |
-| Chess Club admin | `checkmate@example.com` | `mood9169859` |
-| Code Eight admin | `programming@example.com` | `scan8453630` |
+| Chess Club admin         | `checkmate@example.com`    | `mood9169859` |
+| Code Eight admin         | `programming@example.com`  | `scan8453630` |
 
 ## Team contributions
 
@@ -32,24 +33,24 @@ Start the app locally and enter one of these seeded accounts on the sign-in page
 
 Each use case needs a short description covering its purpose, initiating actor or event, and expected outcome. Link the description, supporting CRC cards, and UML sequence diagram below. A description can live alongside its sequence diagram.
 
-| Team member | Use case                             | Description                                                                                                                                                                                                            |
-|-------------|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Eric Tang   | Register Student Account             | TBD                                                                                                                                                                                                                    |
-| Eric Tang   | Student Event Signup                 | TBD                                                                                                                                                                                                                    |
-| Eric Tang   | View Event Activities                | TBD                                                                                                                                                                                                                    |
-| Eric Tang   | Display Student Stats                | TBD                                                                                                                                                                                                                    |
-| Ryan Lake   | Register Organization Member Account | In sequence diagram                                                                                                                                                                                                    |
-| Ryan Lake   | Confirm second use case              | In sequence diagram                                                                                                                                                                                                    |
-| Ryan Lake   | Event Creation                       | In sequence diagram                                                                                                                                                                                                    |
-| Ryan Lake   | Activity Creation                    | In sequence diagram                                                                                                                                                                                                    |
-| Ryan Kane   | Manage Rewards Catalog               | Allows organization administrators to add new rewards with a name, point cost, and starting quantity, adjust the stock of existing rewards, and remove rewards from the catalog.                                       |
-| Ryan Kane   | View Rewards Catalog                 | Allows users to browse available campus rewards and view their point costs and remaining quantities. Students can claim eligible rewards, while organization administrators have access to reward management controls. |
-| Ryan Kane   | Claim Reward                         | Allows students to redeem a reward using their accumulated points. The system verifies sufficient points and stock, sends a confirmation email, and then deducts the reward quantity and student points.               |
-| Ryan Kane   | View Organizations                   | Allows students and organization members to browse a directory of campus organizations and view their associated upcoming and ongoing events.                                                                          |
-| Evan Barber | View Event Calendar                  | TBD                                                                                                                                                                                                                    |
-| Evan Barber | Participation Record Creation        | TBD                                                                                                                                                                                                                    |
-| Evan Barber | View Event Summary                   | TBD                                                                                                                                                                                                                    |
-| Evan Barber | Login System                         | TBD                                                                                                                                                                                                                    |
+| Team member | Use case                              | Description                                                                                                                                                                                                            |
+|-------------|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Eric Tang   | Register Student Account              | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | Student Event Signup                  | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | View Event Activities                 | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | Display Student Stats                 | TBD                                                                                                                                                                                                                    |
+| Ryan Lake   | Register Organization Member Account  | In sequence diagram                                                                                                                                                                                                    |
+| Ryan Lake   | Display Student Participation Records | In sequence diagram                                                                                                                                                                                                    |
+| Ryan Lake   | Event Creation                        | In sequence diagram                                                                                                                                                                                                    |
+| Ryan Lake   | Activity Creation                     | In sequence diagram                                                                                                                                                                                                    |
+| Ryan Kane   | Manage Rewards Catalog                | Allows organization administrators to add new rewards with a name, point cost, and starting quantity, adjust the stock of existing rewards, and remove rewards from the catalog.                                       |
+| Ryan Kane   | View Rewards Catalog                  | Allows users to browse available campus rewards and view their point costs and remaining quantities. Students can claim eligible rewards, while organization administrators have access to reward management controls. |
+| Ryan Kane   | Claim Reward                          | Allows students to redeem a reward using their accumulated points. The system verifies sufficient points and stock, sends a confirmation email, and then deducts the reward quantity and student points.               |
+| Ryan Kane   | View Organizations                    | Allows students and organization members to browse a directory of campus organizations and view their associated upcoming and ongoing events.                                                                          |
+| Evan Barber | View Event Calendar                   | TBD                                                                                                                                                                                                                    |
+| Evan Barber | Participation Record Creation         | TBD                                                                                                                                                                                                                    |
+| Evan Barber | View Event Summary                    | TBD                                                                                                                                                                                                                    |
+| Evan Barber | Login System                          | TBD                                                                                                                                                                                                                    |
 
 ## Design patterns
 
