@@ -7,6 +7,18 @@ Campus Achievement System is a C# application for UNC Charlotte students and cam
 - [Installation and startup instructions](../../README.md#run-the-dashboard-locally)
 - Configuration and how to use the app — TBD
 
+### Demo accounts
+
+Start the app locally and enter one of these seeded accounts on the sign-in page.
+
+| Account | Email | Password |
+| --- | --- | --- |
+| Jane Doe (student) | `jane@example.com` | Leave blank |
+| UNCC Volunteers admin | `alex@charlotte.edu` | `sire7302617` |
+| Career Development admin | `career.admin@example.com` | `rays3234198` |
+| Chess Club admin | `checkmate@example.com` | `mood9169859` |
+| Code Eight admin | `programming@example.com` | `scan8453630` |
+
 ## Team contributions
 
 | Team member | Main contributions |
