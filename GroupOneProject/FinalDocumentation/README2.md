@@ -21,12 +21,12 @@ Start the app locally and enter one of these seeded accounts on the sign-in page
 
 ## Team contributions
 
-| Team member | Main contributions                                                                                                                                                                                                                                                                                                                                   |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Eric Tang   | Built the campus rewards dashboard, connected it to the backend. Added the event calendar to the dashboard. Implemented student registration using Chain of Responsibility and added event signup with duplicate preventation. Added admin sign-in, and one command setup and startup. Reformatted presentation poseter to fit in a vertical layout. |
-| Ryan Lake   | TBD                                                                                                                                                                                                                                                                                                                                                  |
-| Ryan Kane   | TBD                                                                                                                                                                                                                                                                                                                                                  |
-| Evan Barber | TBD                                                                                                                                                                                                                                                                                                                                                  |
+| Team member | Main contributions |
+|-------------|--------------------|
+| Eric Tang   | TBD                |
+| Ryan Lake   | TBD                |
+| Ryan Kane   | TBD                |
+| Evan Barber | TBD                |
 
 ## Individual use cases
 
@@ -34,10 +34,10 @@ Each use case needs a short description covering its purpose, initiating actor o
 
 | Team member | Use case                             | Description                                                                                                                                                                                                            |
 |-------------|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Eric Tang   | Register Student Account             | A new student submits their student ID, full name, and UNCC email. The system validates the information, checks for duplicates, and creates the account.                                                               |
-| Eric Tang   | Student Event Signup                 | A signed-in student signs up for an event. The system adds them to the event roster and prevents duplicate signups.                                                                                                    |
-| Eric Tang   | View Event Activities                | A signed-in student opens an event to view its activities, including their descriptions, point values, and scheduled times when available.                                                                             |
-| Eric Tang   | Display Student Stats                | A signed-in student opens the dashboard to see their points valalnce and totals events for event signups, completed activies, and attended events.                                                                     |
+| Eric Tang   | Register Student Account             | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | Student Event Signup                 | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | View Event Activities                | TBD                                                                                                                                                                                                                    |
+| Eric Tang   | Display Student Stats                | TBD                                                                                                                                                                                                                    |
 | Ryan Lake   | Register Organization Member Account | In sequence diagram                                                                                                                                                                                                    |
 | Ryan Lake   | Confirm second use case              | In sequence diagram                                                                                                                                                                                                    |
 | Ryan Lake   | Event Creation                       | In sequence diagram                                                                                                                                                                                                    |
@@ -63,7 +63,7 @@ Each use case needs a short description covering its purpose, initiating actor o
 ## Shared team deliverables
 
 - Comprehensive UML class diagram — TBD
-- Team photo — done
+- Team photo — TBD
 - GIF demonstrations of key workflows — TBD
 
 ## Before submitting
