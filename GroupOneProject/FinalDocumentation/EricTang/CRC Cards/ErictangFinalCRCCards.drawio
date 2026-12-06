@@ -1,0 +1,412 @@
+<mxfile host="drawio-plugin" modified="2026-12-05T23:40:14.438Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="oT9O4HhFwqpDFSLi_Qb6" type="embed" pages="4">
+  <diagram name="API and account lookup" id="eric-tang-crc-1">
+    <mxGraphModel dx="942" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2-1" value="FINAL PROJECT CRC CARD WORKSHEET" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#005035;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="20" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-2" value="Class / Interface - Responsibility - Collaborator - Design Evolution" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#667085;fontSize=12;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="58" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-3" value="&lt;b&gt;Eric Tang&lt;/b&gt; &amp;nbsp;|&amp;nbsp; Group One &amp;nbsp;|&amp;nbsp; Page 1 of 4" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#1F2933;fontSize=11;align=right;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="555" y="58" width="265" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-4" value="" style="rounded=0;html=1;fillColor=#A49665;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="30" y="88" width="790" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-20" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="144" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-21" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="140" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-22" value="CRC CARD 1" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="140" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-23" value="&lt;b&gt;Class:&lt;/b&gt; StudentsController&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="140" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-24" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="182" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-25" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="182" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-26" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Reject an email already assigned to an organization member.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;2. Delegate registration and return the created student.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;3. Retrieve points, attendance totals, and history for the signed-in student.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="212" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-27" value="&lt;div style=&quot;font-size:10px;line-height:11px;&quot;&gt;1. CampusController&lt;br&gt;2. StudentRegistrationRequest&lt;br&gt;3. IAuthenticationService&lt;br&gt;4. StudentRegistrationService&lt;br&gt;5. StudentResponse&lt;br&gt;6. IStudentService&lt;br&gt;7. IEventManager&lt;br&gt;8. IParticipationService&lt;br&gt;9. IStudentDashboardService&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="212" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-28" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account, Display Student Stats" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="320" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-30" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="34" y="693" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-32" value="CRC CARD 3" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="579" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-33" value="&lt;b&gt;Class:&lt;/b&gt; AuthenticationService&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="579" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-34" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="621" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-35" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="621" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-36" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Look up the trimmed email case-insensitively and report the matching account’s role.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;2. This lets the registration endpoint reject an email used by an organization member.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="651" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-37" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. IAuthenticationService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. IStudentService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. IOrgMemberService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;4. IOrganizationService&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="651" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-38" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="759" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-40" value="DESIGN EVOLUTION CHECK" style="rounded=1;arcSize=30;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="915" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-41" value="[ ] Current responsibilities match the C# source&lt;br&gt;[ ] Each card names its use cases&lt;br&gt;[ ] Shared domain and service cards are referenced" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-42" value="[ ] Collaborators match the backend sequences&lt;br&gt;[ ] Registration handlers follow the validation order&lt;br&gt;[ ] Shared class diagram includes the new classes" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="435" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-1" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="360" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-2" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="356" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-3" value="CRC CARD 2" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="356" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-4" value="&lt;b&gt;Class:&lt;/b&gt; EventsController&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="356" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-5" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="398" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-6" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="398" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-7" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Verify the student and delegate event signup.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;2. Report duplicate signup.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;3. List events and activities with host names, schedules, and roster information.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="44" y="428" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-8" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. CampusController&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. IStudentService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. IEventManager&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;4. IActivityManager&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;5. IOrganizationService&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="428" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-9" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Student Event Signup, View Event Activities, Display Student Stats" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="536" width="790" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Registration chain" id="eric-tang-crc-2">
+    <mxGraphModel dx="1334" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2-1" value="CRC CARD WORKSHEET" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#005035;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="20" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-2" value="Class / Interface - Responsibility - Collaborator - Design Evolution" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#667085;fontSize=12;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="58" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-3" value="&lt;b&gt;Eric Tang&lt;/b&gt; &amp;nbsp;|&amp;nbsp; Group One &amp;nbsp;|&amp;nbsp; Page 2 of 4" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#1F2933;fontSize=11;align=right;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="555" y="58" width="265" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-4" value="" style="rounded=0;html=1;fillColor=#A49665;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="30" y="88" width="790" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-20" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="34" y="144" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-21" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="30" y="140" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-22" value="CRC CARD 4" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="140" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-23" value="&lt;b&gt;Class:&lt;/b&gt; StudentRegistrationRequest&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="148" y="140" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-24" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="182" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-25" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="182" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-26" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Carry the student ID, name, and email.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;2. Trim the name and email and represent missing text as empty strings for validation.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="212" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-27" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. StudentsController&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. RegistrationHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="212" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-28" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="320" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-30" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="34" y="693" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-31" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="26" y="590" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-32" value="CRC CARD 6" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="579" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-33" value="&lt;b&gt;Class:&lt;/b&gt; RegistrationHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="148" y="579" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-34" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="621" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-35" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="621" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-36" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Define the shared handler operation, link successors, and forward a request to the next handler after validation.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="651" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-37" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. successor RegistrationHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="651" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-38" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="759" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-40" value="DESIGN EVOLUTION CHECK" style="rounded=1;arcSize=30;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="915" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-41" value="[ ] Current responsibilities match the C# source&lt;br&gt;[ ] Each card names its use cases&lt;br&gt;[ ] Shared domain and service cards are referenced" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-42" value="[ ] Collaborators match the backend sequences&lt;br&gt;[ ] Registration handlers follow the validation order&lt;br&gt;[ ] Shared class diagram includes the new classes" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="435" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-1" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="34" y="360" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-2" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="30" y="356" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-3" value="CRC CARD 5" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="356" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-4" value="&lt;b&gt;Class:&lt;/b&gt; StudentRegistrationService&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="148" y="356" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-5" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="398" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-6" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="398" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-7" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Assemble the handlers in validation order, pass each request to the first handler, and return the created student.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="34" y="428" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-8" value="&lt;div style=&quot;font-size:10px;line-height:11px;&quot;&gt;1. StudentRegistrationRequest&lt;br&gt;2. IStudentService&lt;br&gt;3. StudentIdHandler&lt;br&gt;4. StudentNameHandler&lt;br&gt;5. UniversityEmailHandler&lt;br&gt;6. DuplicateStudentHandler&lt;br&gt;7. CreateStudentHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="525" y="428" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-9" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="536" width="790" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Registration validation" id="eric-tang-crc-3">
+    <mxGraphModel dx="1334" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2-1" value="CRC CARD WORKSHEET" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#005035;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="20" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-2" value="Class / Interface - Responsibility - Collaborator - Design Evolution" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#667085;fontSize=12;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="58" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-3" value="&lt;b&gt;Eric Tang&lt;/b&gt; &amp;nbsp;|&amp;nbsp; Group One &amp;nbsp;|&amp;nbsp; Page 3 of 4" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#1F2933;fontSize=11;align=right;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="555" y="58" width="265" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-4" value="" style="rounded=0;html=1;fillColor=#A49665;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="30" y="88" width="790" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-20" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="134" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-21" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="130" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-22" value="CRC CARD 7" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="130" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-23" value="&lt;b&gt;Class:&lt;/b&gt; StudentIdHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp; &amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="130" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-24" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="172" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-25" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="172" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-26" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Require a positive student ID before forwarding.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="202" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-27" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. RegistrationHandler&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. StudentNameHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="202" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-28" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="310" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-30" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="573" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-31" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="569" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-32" value="CRC CARD 9" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="569" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-33" value="&lt;b&gt;Class:&lt;/b&gt; UniversityEmailHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;New for final project" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="569" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-34" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="611" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-35" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="611" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-36" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Require a valid address with the exact domain charlotte.edu before forwarding.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="641" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-37" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. RegistrationHandler&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. MailAddress&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;4. DuplicateStudentHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="641" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-38" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="749" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-40" value="DESIGN EVOLUTION CHECK" style="rounded=1;arcSize=30;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="915" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-41" value="[ ] Current responsibilities match the C# source&lt;br&gt;[ ] Each card names its use cases&lt;br&gt;[ ] Shared domain and service cards are referenced" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-42" value="[ ] Collaborators match the backend sequences&lt;br&gt;[ ] Registration handlers follow the validation order&lt;br&gt;[ ] Shared class diagram includes the new classes" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="435" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-1" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="350" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-2" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="346" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-3" value="CRC CARD 8" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="346" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-4" value="&lt;b&gt;Class:&lt;/b&gt; StudentNameHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="346" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-5" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="388" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-6" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="388" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-7" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Require a nonblank name before forwarding.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="44" y="418" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-8" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. RegistrationHandler&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. UniversityEmailHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="418" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-9" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="526" width="790" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Duplicate check and creation" id="eric-tang-crc-4">
+    <mxGraphModel dx="1334" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2-1" value="CRC CARD WORKSHEET" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#005035;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="20" width="540" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-2" value="Class / Interface - Responsibility - Collaborator - Design Evolution" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#667085;fontSize=12;align=left;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="30" y="58" width="540" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-3" value="&lt;b&gt;Eric Tang&lt;/b&gt; &amp;nbsp;|&amp;nbsp; Group One &amp;nbsp;|&amp;nbsp; Page 4 of 4" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#1F2933;fontSize=11;align=right;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="555" y="58" width="265" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-4" value="" style="rounded=0;html=1;fillColor=#A49665;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="30" y="88" width="790" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-20" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="154" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-21" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="150" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-22" value="CRC CARD 10" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="150" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-23" value="&lt;b&gt;Class:&lt;/b&gt; DuplicateStudentHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="150" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-24" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="192" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-25" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="192" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-26" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Reject a student ID or email already in the student collection.&lt;/div&gt;&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;2. Compare emails case-insensitively.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="222" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-27" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. RegistrationHandler&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. IStudentService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;4. CreateStudentHandler&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="222" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-28" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="330" width="790" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-40" value="DESIGN EVOLUTION CHECK" style="rounded=1;arcSize=30;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="915" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-41" value="[ ] Current responsibilities match the C# source&lt;br&gt;[ ] Each card names its use cases&lt;br&gt;[ ] Shared domain and service cards are referenced" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="30" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t2-42" value="[ ] Collaborators match the backend sequences&lt;br&gt;[ ] Registration handlers follow the validation order&lt;br&gt;[ ] Shared class diagram includes the new classes" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="435" y="947" width="385" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-1" value="" style="rounded=1;arcSize=14;html=1;fillColor=#000000;fillOpacity=8;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="44" y="370" width="782" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-2" value="" style="rounded=1;arcSize=14;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="40" y="366" width="790" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-3" value="CRC CARD 11" style="rounded=1;arcSize=14;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="40" y="366" width="118" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-4" value="&lt;b&gt;Class:&lt;/b&gt; CreateStudentHandler&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;b&gt;Complete&lt;/b&gt;&amp;nbsp;&amp;nbsp;" style="whiteSpace=wrap;html=1;fillColor=#005035;strokeColor=#005035;fontColor=#FFFFFF;fontSize=11;align=left;verticalAlign=middle;spacingLeft=12;" parent="1" vertex="1">
+          <mxGeometry x="158" y="366" width="672" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-5" value="RESPONSIBILITIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="408" width="495" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-6" value="COLLABORATORS / DEPENDENCIES" style="whiteSpace=wrap;html=1;fillColor=#EAF3EF;strokeColor=#D0D5DD;fontColor=#005035;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="408" width="295" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-7" value="&lt;div style=&quot;margin:0 0 7px 0;&quot;&gt;1. Create a student with zero points, save it through the student service, and return the student.&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="44" y="438" width="495" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-8" value="&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;1. RegistrationHandler&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;2. StudentRegistrationRequest&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;3. IStudentService&lt;/div&gt;&lt;div style=&quot;margin:0 0 3px 0;&quot;&gt;4. Student&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10.5;align=left;verticalAlign=top;spacingTop=8;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="535" y="438" width="295" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eQQZDd6Gp77M0DS0M5Hp-9" value="&lt;b&gt;Use cases:&lt;/b&gt;&amp;nbsp;Register Student Account" style="whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#D0D5DD;fontColor=#1F2933;fontSize=10;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="546" width="790" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
