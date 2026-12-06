@@ -33,7 +33,7 @@ Each use case needs a short description covering its purpose, initiating actor o
 | Ryan Kane | Manage Rewards Catalog | TBD | TBD | TBD |
 | Ryan Kane | View Rewards Catalog | TBD | TBD | TBD |
 | Ryan Kane | Claim Reward | TBD | TBD | TBD |
-| Ryan Kane | View Organizations | TBD | TBD | TBD |
+| Ryan Kane | View Organizations | TBD | (https://github.com/RyanLake1/GroupOneProject/blob/master/GroupOneProject/Test2MemoCRC.drawio.pdf) | TBD |
 | Evan Barber | View Event Calendar | TBD | TBD | TBD |
 | Evan Barber | Participation Record Creation | TBD | TBD | TBD |
 | Evan Barber | View Event Summary | TBD | TBD | TBD |
