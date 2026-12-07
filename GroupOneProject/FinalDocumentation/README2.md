@@ -56,8 +56,8 @@ Each use case needs a short description covering its purpose, initiating actor o
 
 ## Shared team deliverables
 
-- Comprehensive CRC cards — TBD
-- Comprehensive UML class diagram — TBD
+- Comprehensive CRC cards — Group1_CRC_Final.pdf
+- Comprehensive UML class diagram — Group1_UML_Final.png
 - Team photo — Group1Photojpeg.jpg
 - GIF demonstrations of key workflows — G1gifDemo.gif
 
